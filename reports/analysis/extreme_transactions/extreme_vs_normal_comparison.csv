@@ -1,0 +1,5 @@
+,amount_aed,amount_aed,amount_aed,amount_aed,amount_aed,bedrooms,bedrooms,bedrooms,bedrooms,bedrooms,built_up_area_sqm,built_up_area_sqm,built_up_area_sqm,built_up_area_sqm,built_up_area_sqm,plot_area_sqm,plot_area_sqm,plot_area_sqm,plot_area_sqm,plot_area_sqm,balcony_area_sqm,balcony_area_sqm,balcony_area_sqm,balcony_area_sqm,balcony_area_sqm
+,count,median,mean,min,max,count,median,mean,min,max,count,median,mean,min,max,count,median,mean,min,max,count,median,mean,min,max
+Price_Group,,,,,,,,,,,,,,,,,,,,,,,,,
+10M or Below,480,1621944.0,2048265.1316458334,175000.0,9000000.0,457,2.0,1.8183807439824946,0.0,6.0,464,100.775,129.59633620689655,15.12,680.97,130,202.115,384.6823846153846,60.65,7731.52,480,6.5600000000000005,9.887916666666666,0.0,227.78
+Above 10M,20,16110000.0,54262442.25,10808800.0,508000000.0,10,5.0,4.7,2.0,6.0,11,679.68,738.6936363636364,231.13,1717.4,18,1169.0149999999999,16981.812777777777,560.75,240901.44,20,0.0,2.7975000000000003,0.0,31.36

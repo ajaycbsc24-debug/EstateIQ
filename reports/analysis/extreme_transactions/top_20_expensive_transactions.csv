@@ -1,0 +1,21 @@
+amount_aed,property_type,property_category,district_name_en,bedrooms,built_up_area_sqm,plot_area_sqm,completion_status,sale_market,transaction_year
+508000000.0,commercial_plot,commercial,Palm Jumeirah,,,31712.03,ready,secondary,2021
+141205920.0,mixed_use_land,commercial,Naia Island,,,2186.41,ready,primary,2026
+117000000.0,villa,residential,Palm Jumeirah,,,1127.32,ready,secondary,2026
+49564130.0,residential_plot,residential,The Wilds,,,240901.44,ready,primary,2021
+40000000.0,mixed_use_land,commercial,Jumeirah Bay Islands,,,1622.74,ready,secondary,2021
+25988000.0,villa,residential,Palm Jebel Ali,6.0,717.52,701.39,off_plan,primary,2026
+20151888.0,villa,residential,The Oasis by Emaar,5.0,957.89,973.27,off_plan,primary,2025
+19688800.0,villa,residential,Palm Jebel Ali,6.0,679.68,685.0,off_plan,primary,2024
+18152599.0,villa,residential,Mohammed Bin Rashid City (MBR City),5.0,1217.64,560.75,off_plan,primary,2026
+16220000.0,villa,residential,Nad Al Sheba Gardens,5.0,525.0,704.41,off_plan,primary,2026
+16000000.0,villa,residential,Dubai Hills Estate,,1717.4,1717.47,ready,secondary,2021
+15103888.0,villa,residential,The Oasis by Emaar,5.0,736.01,852.83,off_plan,primary,2025
+14500000.0,apartment,residential,Downtown Dubai,4.0,283.92,,ready,secondary,2026
+12600000.0,apartment,residential,Za'abeel,2.0,231.13,,ready,primary,2026
+12500000.0,villa,residential,Al Safa,,,1393.55,ready,secondary,2025
+12000000.0,industrial_land,commercial,Dubai Industrial City,,,15429.77,ready,secondary,2022
+12000000.0,villa,residential,Nad Al Sheba Gardens,5.0,611.37,707.26,off_plan,secondary,2023
+12000000.0,villa,residential,The Villa,4.0,448.07,934.78,ready,secondary,2024
+11764820.0,villa,residential,Umm Al Sheif,,,1210.71,ready,primary,2023
+10808800.0,commercial_plot,commercial,Dubai Islands,,,2251.5,ready,primary,2023

@@ -1,0 +1,2 @@
+Selected_Model,Cross_Validation_MAE,CV_MAE_Standard_Deviation,Best_Parameters
+Baseline Random Forest,3954835.065544182,1642378.5939746818,"{'n_estimators': 300, 'min_samples_split': 5, 'min_samples_leaf': 4, 'max_features': 0.5, 'max_depth': 20, 'bootstrap': False}"

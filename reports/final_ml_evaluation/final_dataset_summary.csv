@@ -1,0 +1,2 @@
+Total_Records,Total_Columns,Missing_Cells,Transaction_ID_Column,Duplicate_Transaction_IDs,Mean_Price_AED,Median_Price_AED,Minimum_Price_AED,Maximum_Price_AED
+500,47,1998,transaction_hash_id,0,4136832.21638,1691594.0,175000.0,508000000.0

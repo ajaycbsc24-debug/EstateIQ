@@ -1,0 +1,6 @@
+price_band,total_records,training_records,testing_records
+Budget,129,103,26
+Mid-range,250,200,50
+Premium,101,81,20
+Luxury,17,14,3
+Ultra-luxury,3,2,1

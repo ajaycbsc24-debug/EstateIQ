@@ -1,0 +1,14 @@
+Model_File,Size_MB
+models\best_model.pkl,16.023
+models\dummy_regressor.pkl,0.006
+models\extra_trees.pkl,16.023
+models\extra_trees_log_target.pkl,16.04
+models\gradient_boosting.pkl,0.294
+models\random_forest.pkl,10.185
+models\reliable_validation\best_reliable_pipeline.pkl,10.187
+models\stratified\best_model.pkl,10.181
+models\stratified\dummy_regressor.pkl,0.006
+models\stratified\extra_trees.pkl,16.008
+models\stratified\gradient_boosting.pkl,0.202
+models\stratified\random_forest.pkl,10.181
+models\stratified\tuned_random_forest.pkl,5.168

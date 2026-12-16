@@ -1,0 +1,21 @@
+amount_aed,property_type,property_category,district_name_en,bedrooms,built_up_area_sqm,plot_area_sqm,completion_status,sale_market,transaction_year,amount_per_sqm_aed,calculated_built_price_sqm,calculated_plot_price_sqm
+40000000.0,mixed_use_land,commercial,Jumeirah Bay Islands,,,1622.74,ready,secondary,2021,24649.67,,24649.666613259054
+49564130.0,residential_plot,residential,The Wilds,,,240901.44,ready,primary,2021,107.39,,205.74443224581805
+508000000.0,commercial_plot,commercial,Palm Jumeirah,,,31712.03,ready,secondary,2021,16019.16,,16019.157398627587
+16000000.0,villa,residential,Dubai Hills Estate,,1717.4,1717.47,ready,secondary,2021,9316.03,9316.4085245138,9316.028809819094
+12000000.0,industrial_land,commercial,Dubai Industrial City,,,15429.77,ready,secondary,2022,777.72,,777.7173606605932
+10808800.0,commercial_plot,commercial,Dubai Islands,,,2251.5,ready,primary,2023,4800.71,,4800.710637352876
+11764820.0,villa,residential,Umm Al Sheif,,,1210.71,ready,primary,2023,9717.29,,9717.28985471335
+12000000.0,villa,residential,Nad Al Sheba Gardens,5.0,611.37,707.26,off_plan,secondary,2023,16966.89,19628.048481279748,16966.886293583688
+12000000.0,villa,residential,The Villa,4.0,448.07,934.78,ready,secondary,2024,12837.11,26781.529671703083,12837.245127195703
+19688800.0,villa,residential,Palm Jebel Ali,6.0,679.68,685.0,off_plan,primary,2024,28742.77,28967.74952919021,28742.77372262774
+20151888.0,villa,residential,The Oasis by Emaar,5.0,957.89,973.27,off_plan,primary,2025,20705.34,21037.789307749325,20705.341785938126
+15103888.0,villa,residential,The Oasis by Emaar,5.0,736.01,852.83,off_plan,primary,2025,17710.32,20521.308134400348,17710.315068653774
+12500000.0,villa,residential,Al Safa,,,1393.55,ready,secondary,2025,8969.9,,8969.897025582146
+141205920.0,mixed_use_land,commercial,Naia Island,,,2186.41,ready,primary,2026,64583.46,,64583.458729149614
+12600000.0,apartment,residential,Za'abeel,2.0,231.13,,ready,primary,2026,54514.78,54514.77523471639,
+16220000.0,villa,residential,Nad Al Sheba Gardens,5.0,525.0,704.41,off_plan,primary,2026,23026.36,30895.238095238095,23026.362487755712
+18152599.0,villa,residential,Mohammed Bin Rashid City (MBR City),5.0,1217.64,560.75,off_plan,primary,2026,32372.0,14908.017969186294,32372.0
+25988000.0,villa,residential,Palm Jebel Ali,6.0,717.52,701.39,off_plan,primary,2026,37052.14,36219.19946482328,37052.13932334365
+14500000.0,apartment,residential,Downtown Dubai,4.0,283.92,,ready,secondary,2026,51070.72,51070.72414764722,
+117000000.0,villa,residential,Palm Jumeirah,,,1127.32,ready,secondary,2026,99374.87,,103785.97026576306

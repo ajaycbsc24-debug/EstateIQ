@@ -1,0 +1,25 @@
+feature,role,data_type,missing_count,missing_percentage,unique_values
+property_type,Candidate predictor,str,0,0.0,10
+property_category,Candidate predictor,str,0,0.0,2
+bedrooms,Candidate predictor,float64,33,6.6,7
+built_up_area_sqm,Candidate predictor,float64,25,5.0,454
+plot_area_sqm,Candidate predictor,float64,352,70.4,133
+balcony_area_sqm,Candidate predictor,float64,0,0.0,296
+completion_status,Candidate predictor,str,0,0.0,2
+sale_market,Candidate predictor,str,0,0.0,2
+district_name_en,Candidate predictor,str,0,0.0,110
+latitude,Candidate predictor,float64,0,0.0,470
+longitude,Candidate predictor,float64,0,0.0,470
+transaction_year,Candidate predictor,int64,0,0.0,6
+transaction_month,Candidate predictor,int64,0,0.0,12
+amount_per_sqm_aed,Potential leakage / excluded,float64,0,0.0,500
+calculated_built_price_sqm,Potential leakage / excluded,float64,25,5.0,473
+calculated_plot_price_sqm,Potential leakage / excluded,float64,352,70.4,148
+built_price_difference_pct,Potential leakage / excluded,float64,25,5.0,189
+plot_price_difference_pct,Potential leakage / excluded,float64,352,70.4,16
+best_price_difference_pct,Potential leakage / excluded,float64,0,0.0,82
+price_validation_status,Potential leakage / excluded,str,0,0.0,2
+mismatch_severity,Potential leakage / excluded,str,0,0.0,5
+invalid_price_flag,Potential leakage / excluded,bool,0,0.0,1
+invalid_price_per_sqm_flag,Potential leakage / excluded,bool,0,0.0,1
+transaction_hash_id,Potential leakage / excluded,str,0,0.0,500

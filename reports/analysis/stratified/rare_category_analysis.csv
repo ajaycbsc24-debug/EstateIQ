@@ -1,0 +1,127 @@
+Feature,Category,Total_Records,Rare_Category
+completion_status,ready,194,False
+completion_status,off_plan,306,False
+district_name_en,La Mer,1,True
+district_name_en,Jumeirah Bay Islands,1,True
+district_name_en,The Wilds,1,True
+district_name_en,Serena,1,True
+district_name_en,Dubai World Trade Centre (DWTC),1,True
+district_name_en,Culture Village (Jaddaf Waterfront),1,True
+district_name_en,Al Quoz,1,True
+district_name_en,Rukan,1,True
+district_name_en,The Hills,1,True
+district_name_en,Al Satwa,1,True
+district_name_en,Paradise Hills,1,True
+district_name_en,Umm Al Sheif,1,True
+district_name_en,The Meadows,1,True
+district_name_en,Reem,1,True
+district_name_en,The Villa,1,True
+district_name_en,Mina Rashid,1,True
+district_name_en,Bianca,1,True
+district_name_en,Expo City,1,True
+district_name_en,Haven by Aldar,1,True
+district_name_en,Ghaf Woods,1,True
+district_name_en,Living Legends,1,True
+district_name_en,Jumeirah Village Triangle (JVT),1,True
+district_name_en,Mirdif,1,True
+district_name_en,Athlon by Aldar,1,True
+district_name_en,The Sustainable City,1,True
+district_name_en,Sobha Hartland 2,1,True
+district_name_en,Jebel Ali Hills,1,True
+district_name_en,Al Safa,1,True
+district_name_en,Arabian Ranches 2,1,True
+district_name_en,Remraam,1,True
+district_name_en,Naia Island,1,True
+district_name_en,Dubai Internet City,1,True
+district_name_en,The Heights Country Club and Wellness,1,True
+district_name_en,Jumeirah Heights,1,True
+district_name_en,Jebel Ali Village,1,True
+district_name_en,Azizi Milan,1,True
+district_name_en,Mercedes-Benz Places Binghatti City,1,True
+district_name_en,Nad Al Hamar,1,True
+district_name_en,City of Arabia,1,True
+district_name_en,Greenz by Danube,1,True
+district_name_en,Jumeirah Golf Estates,2,True
+district_name_en,Madinat Badr,2,True
+district_name_en,Jumeirah Park,2,True
+district_name_en,Falcon City of Wonders,2,True
+district_name_en,The Springs,2,True
+district_name_en,Dubai Industrial City,2,True
+district_name_en,Dubai Studio City,2,True
+district_name_en,Discovery Gardens,2,True
+district_name_en,City Walk,2,True
+district_name_en,Palm Jebel Ali,2,True
+district_name_en,Al Kifaf,2,True
+district_name_en,DAMAC Sun City,2,True
+district_name_en,The Views,2,True
+district_name_en,The Oasis by Emaar,2,True
+district_name_en,DAMAC Riverside,2,True
+district_name_en,Grand Polo Club & Resort,2,True
+district_name_en,International City Phase 2 (Warsan 4),3,True
+district_name_en,Arabian Ranches,3,True
+district_name_en,Mudon,3,True
+district_name_en,The Lakes,3,True
+district_name_en,Madinat Jumeirah Living,3,True
+district_name_en,Za'abeel,3,True
+district_name_en,Al Wasl,3,True
+district_name_en,Nad Al Sheba Gardens,3,True
+district_name_en,Dubai Design District (D3),3,True
+district_name_en,Reportage Village,3,True
+district_name_en,Jumeirah Garden City,3,True
+district_name_en,DAMAC Islands,3,True
+district_name_en,Wasl Gate,3,True
+district_name_en,Meydan Horizon,3,True
+district_name_en,DAMAC Islands 2,3,True
+district_name_en,Downtown Jebel Ali,3,True
+district_name_en,Dubai Healthcare City Phase 2,4,True
+district_name_en,Dubai Production City (IMPZ),4,True
+district_name_en,Dubai Sports City,4,True
+district_name_en,Green Community,4,True
+district_name_en,The Greens,4,True
+district_name_en,Dubai Maritime City,4,True
+district_name_en,Jumeirah Beach Residence (JBR),5,True
+district_name_en,Majan,5,True
+district_name_en,Villanova,5,True
+district_name_en,Dubai Silicon Oasis (DSO),5,True
+district_name_en,Meydan,5,True
+district_name_en,Dubai Islands,5,True
+district_name_en,The Valley by Emaar,5,True
+district_name_en,Dubai Science Park,5,True
+district_name_en,Tilal Al Ghaf,6,True
+district_name_en,International City,6,True
+district_name_en,Motor City,6,True
+district_name_en,Arabian Ranches 3,6,True
+district_name_en,Dubai Investments Park (DIP),6,True
+district_name_en,Palm Jumeirah,7,True
+district_name_en,DAMAC Hills,7,True
+district_name_en,Mohammed Bin Rashid City (MBR City),7,True
+district_name_en,Town Square,7,True
+district_name_en,Dubai Land Residence Complex (DLRC),8,True
+district_name_en,Sobha Hartland,8,True
+district_name_en,Al Furjan,10,False
+district_name_en,Arjan,12,False
+district_name_en,Dubai Harbour,13,False
+district_name_en,Jumeirah Lakes Towers (JLT),13,False
+district_name_en,Dubai Creek Harbour,14,False
+district_name_en,DAMAC Lagoons,14,False
+district_name_en,DAMAC Hills 2 (Akoya by DAMAC),15,False
+district_name_en,Dubai South,15,False
+district_name_en,Dubai Marina,17,False
+district_name_en,Downtown Dubai,18,False
+district_name_en,Dubai Hills Estate,20,False
+district_name_en,Business Bay,37,False
+district_name_en,Jumeirah Village Circle (JVC),44,False
+property_category,commercial,18,False
+property_category,residential,482,False
+property_type,shop,1,True
+property_type,industrial_land,1,True
+property_type,mixed_use_land,4,True
+property_type,commercial_plot,6,True
+property_type,office,6,True
+property_type,residential_plot,8,True
+property_type,townhouse,12,False
+property_type,hotel_apartment,13,False
+property_type,villa,117,False
+property_type,apartment,332,False
+sale_market,secondary,176,False
+sale_market,primary,324,False
