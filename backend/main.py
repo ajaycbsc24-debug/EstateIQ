@@ -7,8 +7,12 @@ from backend.app.core.config import (
     DEBUG
 )
 
+# API routers
 from backend.app.api.properties import router as properties_router
+from backend.app.api.predictions import router as predictions_router
 
+
+# Create FastAPI application
 app = FastAPI(
     title=f"{PROJECT_NAME} API",
     description="AI-Powered Dubai Real Estate Intelligence Platform",
@@ -16,9 +20,13 @@ app = FastAPI(
     debug=DEBUG
 )
 
+
+# Register API routers
 app.include_router(properties_router)
+app.include_router(predictions_router)
 
 
+# Home endpoint
 @app.get("/")
 def home():
     return {
@@ -29,6 +37,7 @@ def home():
     }
 
 
+# Health check endpoint
 @app.get("/health")
 def health_check():
     return {

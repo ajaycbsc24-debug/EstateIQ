@@ -2,7 +2,11 @@
 from backend.app.database.connection import Base, engine
 
 # Import all models so SQLAlchemy registers their tables
-from backend.app.models import Property, PropertyTransaction
+from backend.app.models import (
+    Property,
+    PropertyTransaction,
+    PropertyPrediction
+)
 
 
 def init_db():
