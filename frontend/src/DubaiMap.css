@@ -1,0 +1,242 @@
+
+/* =========================================
+   ESTATEIQ MAPLIBRE — DARK 3D CITY
+========================================= */
+
+.estateiq-maplibre-canvas {
+  height: 650px;
+  min-height: 650px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: #06111e;
+  border: 1px solid rgba(80, 190, 230, 0.2);
+}
+
+.estateiq-maplibre-container {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: #06111e;
+}
+
+.estateiq-maplibre-container .maplibregl-map {
+  width: 100%;
+  height: 100%;
+}
+
+.estateiq-maplibre-container .maplibregl-canvas {
+  outline: none;
+}
+
+.estateiq-maplibre-container .maplibregl-ctrl-group {
+  background: rgba(8, 20, 36, 0.94);
+  border: 1px solid rgba(125, 229, 255, 0.2);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.estateiq-maplibre-container .maplibregl-ctrl-group button {
+  background-color: transparent;
+}
+
+.estateiq-maplibre-container .maplibregl-ctrl-group button span {
+  filter: invert(1);
+}
+
+.estateiq-maplibre-container .maplibregl-ctrl-scale {
+  color: #d9f8ff;
+  background: rgba(8, 20, 36, 0.8);
+  border-color: #7de5ff;
+}
+
+.estateiq-maplibre-container .maplibregl-ctrl-attrib {
+  background: rgba(8, 20, 36, 0.8);
+  color: #c4d7e8;
+}
+
+/* Transaction layer selector */
+.estateiq-maplibre-canvas .estateiq-map-layer-control {
+  top: 18px;
+  left: 18px;
+  z-index: 5;
+}
+
+/* Camera controls */
+.estateiq-map-camera-control {
+  position: absolute;
+  z-index: 5;
+  top: 18px;
+  right: 65px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px;
+  border: 1px solid rgba(125, 229, 255, 0.2);
+  border-radius: 12px;
+  background: rgba(8, 18, 35, 0.92);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+.estateiq-map-camera-control > span {
+  color: #7de5ff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  margin: 0 5px;
+}
+
+.estateiq-map-camera-control button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 33px;
+  padding: 7px 10px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: #b6c9dc;
+  background: transparent;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.estateiq-map-camera-control button:hover,
+.estateiq-map-camera-control button.active {
+  color: #7de5ff;
+  border-color: rgba(125, 229, 255, 0.3);
+  background: rgba(54, 188, 231, 0.16);
+}
+
+/* Map loading */
+.estateiq-map-loading {
+  position: absolute;
+  z-index: 10;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  color: #9cecff;
+  background: rgba(4, 14, 26, 0.94);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Map branding */
+.estateiq-map-attribution {
+  position: absolute;
+  z-index: 4;
+  left: 18px;
+  bottom: 18px;
+  padding: 8px 11px;
+  border: 1px solid rgba(125, 229, 255, 0.15);
+  border-radius: 7px;
+  color: #8aa8c0;
+  background: rgba(5, 17, 30, 0.82);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  pointer-events: none;
+}
+
+/* Transaction popup */
+.estateiq-map-popup-container .maplibregl-popup-content {
+  padding: 16px;
+  border: 1px solid rgba(38, 188, 233, 0.3);
+  border-radius: 12px;
+  color: #d9eafa;
+  background: #0b1b2d;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+}
+
+.estateiq-map-popup-container .maplibregl-popup-close-button {
+  color: #9fc7dc;
+  font-size: 19px;
+}
+
+.estateiq-map-popup-container .maplibregl-popup-tip {
+  border-top-color: #0b1b2d;
+  border-bottom-color: #0b1b2d;
+}
+
+.estateiq-map-popup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 180px;
+}
+
+.estateiq-map-popup .estateiq-popup-label {
+  color: #61d9f6;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.estateiq-map-popup strong {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.estateiq-map-popup span:not(.estateiq-popup-label),
+.estateiq-map-popup small {
+  color: #9db3c8;
+  font-size: 11px;
+}
+
+.estateiq-map-popup b {
+  color: #58dfff;
+  font-size: 18px;
+}
+
+/* Responsive map */
+@media (max-width: 760px) {
+  .estateiq-maplibre-canvas {
+    height: 560px;
+    min-height: 560px;
+  }
+
+  .estateiq-maplibre-canvas .estateiq-map-layer-control {
+    top: 12px;
+    left: 12px;
+    min-width: 115px;
+    padding: 9px;
+  }
+
+  .estateiq-map-camera-control {
+    top: 12px;
+    right: 12px;
+    padding: 6px;
+    gap: 3px;
+  }
+
+  .estateiq-map-camera-control > span {
+    display: none;
+  }
+
+  .estateiq-map-camera-control button {
+    padding: 7px;
+  }
+
+  .estateiq-map-attribution {
+    bottom: 12px;
+    left: 12px;
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 420px) {
+  .estateiq-maplibre-canvas {
+    height: 500px;
+    min-height: 500px;
+  }
+
+  .estateiq-map-camera-control {
+    flex-direction: column;
+  }
+}

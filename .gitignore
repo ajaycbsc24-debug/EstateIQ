@@ -39,3 +39,7 @@ tmp/
 # Operating System
 .DS_Store
 Thumbs.db
+# Frontend generated and duplicate files
+.frontend/
+frontend/node_modules/
+frontend/dist/
